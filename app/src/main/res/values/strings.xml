@@ -1,3 +1,5 @@
 <resources>
-    <string name="app_name">TeamTeachingPractice</string>
+    <string name="app_name">GALERIA DE IMAGENES</string>
+    <string name="welcome_message">Bienvenido</string>
+    <string name="app_logo_description">Logo de la aplicación principal</string>
 </resources>
